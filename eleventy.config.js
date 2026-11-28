@@ -1,3 +1,29 @@
+import fs from 'fs';
+import path from 'path';
+import postcss from 'postcss';
+import tailwindcss from '@tailwindcss/postcss';
+
+const tailwindImports = 'src/_includes/styles/tailwind.css';
+const outputDir = '_site';
+
 export default async function(eleventyConfig) {
     eleventyConfig.setInputDirectory("src");
+    
+    const assets = {};
+    eleventyConfig.on('eleventy.before', async () => {
+		const source = fs.readFileSync(tailwindImports, 'utf8');
+
+		const { css } = await postcss([
+			tailwindcss()
+		]).process(source, { from: tailwindImports });
+
+		const filename = `main.css`;
+
+		fs.mkdirSync(outputDir, { recursive: true });
+		fs.writeFileSync(path.join(outputDir, filename), css);
+
+		assets.css = `/${filename}`;
+	});
+
+    eleventyConfig.addGlobalData('assets', () => assets);
 };

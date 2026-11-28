@@ -3,12 +3,14 @@
     "version": "2.0.0",
     "main": "sass/main.scss",
     "license": "ISC",
+    "type": "module",
     "devDependencies": {
         "@fortawesome/fontawesome-free": "^7.3.1",
         "@11ty/eleventy": "^3.1.8",
         "@tailwindcss/postcss": "^4.3.5",
         "postcss": "^8.5.34",
-        "tailwindcss": "^4.3.5"
+        "tailwindcss": "^4.3.5",
+        "daisyui": "^5.8.3"
     },
     "scripts": {
         "copy": "mkdir -p ./static/js && npm run copy-bear-cursor-follower",
