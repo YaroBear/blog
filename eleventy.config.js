@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import postcss from 'postcss';
 import tailwindcss from '@tailwindcss/postcss';
+import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
 const tailwindImports = 'src/_includes/styles/tailwind.css';
 const outputDir = '_site';
@@ -26,4 +27,19 @@ export default async function(eleventyConfig) {
 	});
 
     eleventyConfig.addGlobalData('assets', () => assets);
+
+    eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+		// output image formats
+		formats: ["webp"],
+		// output image widths
+		widths: ["auto"],
+		// optional, attributes assigned on <img> nodes override these values
+		htmlOptions: {
+			imgAttributes: {
+				loading: "lazy",
+				decoding: "async",
+			},
+			pictureAttributes: {}
+		},
+	});
 };
