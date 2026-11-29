@@ -2,6 +2,4 @@
 
 ## My blog
 
-Built with ![Zola](https://github.com/getzola/zola) 
-
-![Example Post](https://raw.githubusercontent.com/YaroBear/blog/master/yaros_blog.png)
+Built with ![11ty](https://www.11ty.dev/) 
