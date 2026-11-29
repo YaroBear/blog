@@ -4,10 +4,9 @@ title: Why I love observability
 date: 2024-08-10
 published: "Aug 10, 2024"
 summary: "Why observability underpins operational excellence and helps measure performance, cost, reliability, and security."
+image: /images/posts/why-i-love-observability/otel.png
+alt: open telemetry
 tags:
-  - opentelemetry
-  - application insights
-  - well architected framework
   - observability
 ---
 

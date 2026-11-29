@@ -8,11 +8,7 @@ image: /images/posts/building-a-hydrometer-1/project.webp
 alt: "ESP8266 with MPU6050"
 tags:
   - esp8266
-  - i2c
-  - microcontroller
   - hydrometer
-  - beer brewing
-  - bridging the gap
 ---
 
 ![esp8266 with mpu6050](/images/posts/building-a-hydrometer-1/project.webp)

@@ -26,5 +26,3 @@ I did have my bike lights with me, which helped illuminate the trail and made fo
 I did make it back home safely, covering just over 54 miles in 5 hours and 20 minutes. The journey on the way back was undoubtedly the slowest; partly due to trying to reduce the wind chill, and partly because JRT to my house is mostly just hill climb.
 
 Unfortunately, the cold caused a pretty bad flare of dermatitis all over my ears and scalp... but I still think that the trip was worth it! How else would I have been able to get this awesome picture?
-
-![Utah Lake with my bike](/images/posts/biking-utah-lake/utah_lake.webp)

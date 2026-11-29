@@ -6,8 +6,6 @@ published: "Jul 7, 2020"
 summary: "A welcome to the blog and a preview of the topics I plan to write about."
 tags:
   - welcome
-  - test
-  - hello
 ---
 
 # Welcome

@@ -7,11 +7,8 @@ summary: "An introduction to hydrometers, relative density, Archimedes' principl
 image: /images/posts/building-a-hydrometer-2/twaddels_hydrometer.webp
 alt: "Twaddel hydrometer"
 tags:
+  - esp8266
   - hydrometer
-  - bridging the gap
-  - hydrostatics
-  - accelerometer
-  - "archimedes' principle"
 ---
 
 

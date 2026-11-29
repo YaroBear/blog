@@ -8,3 +8,10 @@
 
 @theme {
 }
+
+svg {
+    height: 1em;
+}
+svg, symbol {
+    overflow: visible;
+}

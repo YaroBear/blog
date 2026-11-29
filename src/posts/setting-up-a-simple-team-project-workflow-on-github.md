@@ -4,11 +4,9 @@ title: Setting up a simple team project workflow on GitHub
 date: 2020-07-19
 published: "Jul 19, 2020"
 summary: "A practical guide to branch protection, build and test checks, and automated deployment for team projects."
-image: /images/posts/setting-up-a-simple-team-project-workflow-on-github/add_rule.png
+image: /images/posts/setting-up-a-simple-team-project-workflow-on-github/actions.png
 alt: "Add a branch protection rule"
 tags:
-  - devops
-  - github
   - github-actions
 ---
 
