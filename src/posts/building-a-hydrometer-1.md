@@ -11,8 +11,6 @@ tags:
   - hydrometer
 ---
 
-![esp8266 with mpu6050](/images/posts/building-a-hydrometer-1/project.webp)
-
 ![reading a hydrometer](/images/posts/building-a-hydrometer-1/hydrometer.webp)
 
 ## Bridging the gap between tutorial following and making fully featured projects

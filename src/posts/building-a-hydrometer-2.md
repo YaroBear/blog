@@ -18,11 +18,7 @@ A hydrometer is a device that measures the **relative density** of liquids. In b
 
 Because relative density is defined as the **ratio** of the densities of two different liquids, non-fermented beer, or *wort*, and water in our case, water is taken to be 1.000. When a hydrometer reads 1.050, this means the density of the wort is 1.050 times that of water.
 
-A hydrometer can look like many things, but a very common one would look like this:
-
-![Twaddel Hydrometer](/images/posts/building-a-hydrometer-2/twaddels_hydrometer.webp)
-
-Isaac Hopkins (Q106121459), Public domain, via Wikimedia Commons
+A hydrometer can look like many things, but a very common one would look like the image at the top of this post.
 
 This one is a glass tube, with a ballast at the bottom to give it upward stability when placed in water. Inside the glass tube is a paper scale that reads the relative density of the liquid when aligned with the surface of the liquid. The scale usually indicates at what temperature the scale was calibrated to. It is recommended that measurements are also taken at that same temperature but there various calculators out there that can adjust for temperature differences.
 
