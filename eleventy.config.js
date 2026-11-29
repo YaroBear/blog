@@ -45,4 +45,8 @@ export default async function(eleventyConfig) {
     });
     
     eleventyConfig.addPlugin(fontAwesomePlugin);
+
+    eleventyConfig.addCollection("posts", (collectionApi) => {
+        return collectionApi.getFilteredByGlob("src/posts/**/*.md");
+    });
 };
