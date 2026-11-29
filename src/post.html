@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Yaroslav Berejnoi</title>
+        <link rel="stylesheet" href="{{ assets.css }}">
+    </head>
+    <body>
+        <div class="flex w-full flex-col px-16 py-8">
+            <header class="flex">
+                <nav class="flex w-full justify-between">
+                    <a href="/" class="font-bold">YAROSLAV BEREJNOI</a>
+                    <div class="flex">
+                        <a role="button" class="btn btn-ghost btn-sm" href="/">Blog</a>
+                        <a role="button" class="btn btn-ghost btn-sm" href="/workbench">Workbench</a>
+                        <a role="button" class="btn btn-ghost btn-sm" href="/photos">Photos</a>
+                    </div>
+                </nav>
+            </header>
+            <div class="divider divider-neutral m-0 h-0"></div>
+            <!-- -->
+
+            <div class="flex w-full justify-between mt-4">
+                <a class="font-bold text-xs" href="/"><i class="fa-solid fa-arrow-left inline-block h-[1em] align-[-0.125em]" aria-hidden="true"></i> HOME</a>
+                <h1 class="text-2xl font-bold">BLOG</h1>
+            </div>
+
+            <!-- -->
+
+            <div class="flex flex-col sm:flex-row w-full justify-between my-8">
+                <h2 class="text-6xl font-bold flex-1">Steve Biko</h2>
+                <div class="flex-1"></div>
+                <p class="flex-2 mt-4 sm:mt-0">
+                    Steve Biko was a South African anti-apartheid activist and leader of the Black Consciousness Movement in the 1960s and 1970s. He was a prominent figure in the struggle against racial segregation and oppression in South Africa, advocating for the empowerment and self-determination of black people. Biko's activism and writings inspired a generation of South Africans to resist apartheid and fight for their rights.
+                </p>
+            </div>
+
+            <!-- -->
+
+            <div class="flex flex-col sm:flex-row w-full justify-between mb-8">
+                <div>
+                    <h3 class="text-xs font-bold">Published</h3>
+                    <h3 class="text-xs">Nov 28, 2026</h3>
+                </div>
+                <ul>
+                    <li role="button" class="btn btn-xs">HERO</li>
+                </ul>
+            </div>
+
+            <!-- -->
+
+            <main class="flex flex-col items-center w-full gap-y-[1em] mb-16">
+                <div>
+                    <img class="h-auto w-auto max-h-[50vh] max-w-full object-contain" alt="biko" src="https://upload.wikimedia.org/wikipedia/commons/e/e6/SteveBiko_DaanWildschut.jpg"/>
+                </div>
+
+                <article class="flex flex-col w-full max-w-prose gap-y-[1em] leading-relaxed">
+                    <p>Steve Biko was a South African anti-apartheid activist and leader of the Black Consciousness Movement in the 1960s and 1970s. He was a prominent figure in the struggle against racial segregation and oppression in South Africa, advocating for the empowerment and self-determination of black people. Biko's activism and writings inspired a generation of South Africans to resist apartheid and fight for their rights.
+                    </p>
+
+                    <p>Steve Biko was a South African anti-apartheid activist and leader of the Black Consciousness Movement in the 1960s and 1970s. He was a prominent figure in the struggle against racial segregation and oppression in South Africa, advocating for the empowerment and self-determination of black people. Biko's activism and writings inspired a generation of South Africans to resist apartheid and fight for their rights.
+                    </p>
+
+                    <p>Steve Biko was a South African anti-apartheid activist and leader of the Black Consciousness Movement in the 1960s and 1970s. He was a prominent figure in the struggle against racial segregation and oppression in South Africa, advocating for the empowerment and self-determination of black people. Biko's activism and writings inspired a generation of South Africans to resist apartheid and fight for their rights.
+                    </p>
+                </article>
+            </main>
+
+            <!-- -->
+            <div class="divider divider-neutral m-0 h-0"></div>
+
+            <!-- -->
+            <footer class="flex justify-between pt-2">
+                <div>
+                    <p class="text-xs">A personal website hand-made by Yaroslav Berejnoi</p>
+                    <p class="text-xs">Read my philosophy <a href="/philosophy" class="link link-primary">here</a></p>
+                </div>
+                <a href="https://hinokodo.itch.io/human-made" target="_blank" rel="noopener">
+                    <img class="w-24" src="images/human_made.svg" alt="human made" />
+                </a>
+            </footer>
+
+        </div>
+        {% getBundle "fontawesome" %}
+    </body>
+    </body>
+</html>
