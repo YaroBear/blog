@@ -8,17 +8,7 @@
     </head>
     <body>
         <div class="flex w-full flex-col px-16 py-8 max-w-6xl mx-auto w-full">
-            <header class="flex">
-                <nav class="flex w-full justify-between">
-                    <a href="/" class="font-bold">YAROSLAV BEREJNOI</a>
-                    <div class="flex">
-                        <a role="button" class="btn btn-ghost btn-sm" href="/">Blog</a>
-                        <a role="button" class="btn btn-ghost btn-sm" href="/workbench">Workbench</a>
-                        <a role="button" class="btn btn-ghost btn-sm" href="/photos">Photos</a>
-                    </div>
-                </nav>
-            </header>
-            <div class="divider divider-neutral m-0 h-0"></div>
+            {% include "header.html" %}
             <!-- -->
 
             <div class="flex w-full justify-center">
@@ -117,18 +107,7 @@
             </div>
 
             <!-- -->
-            <div class="divider divider-neutral m-0 h-0"></div>
-
-            <!-- -->
-            <footer class="flex justify-between pt-2">
-                <div>
-                    <p class="text-xs">A personal website hand-made by Yaroslav Berejnoi</p>
-                    <p class="text-xs">Read my philosophy <a href="/philosophy" class="link link-primary">here</a></p>
-                </div>
-                <a href="https://hinokodo.itch.io/human-made" target="_blank" rel="noopener">
-                    <img class="w-24" src="images/human_made.svg" alt="human made" />
-                </a>
-            </footer>
+            {% include "footer.html" %}
 
         </div>
     </body>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>{{ title }}</title>
+        <link rel="stylesheet" href="{{ assets.css }}" />
+    </head>
+    <body class="flex w-full flex-col px-16 py-8 max-w-6xl mx-auto w-full">
+        {% include "header.html" %}
+
+        <main>{{ content }}</main>
+
+        {% include "footer.html" %}
+    </body>
+    {% getBundle "fontawesome" %}
+</html>
