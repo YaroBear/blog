@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@source '../../**/*.html';
+@source '../../**/*.md';
+
+@theme {
+}
+
+svg {
+    height: 1em;
+}
+svg, symbol {
+    overflow: visible;
+}

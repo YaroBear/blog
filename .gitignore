@@ -4,3 +4,5 @@ node_modules/
 public/
 static/js
 .DS_Store
+_site
+.cache

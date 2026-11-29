@@ -1,16 +1,11 @@
 FROM node:lts-alpine AS assets
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci
+RUN npm i
 COPY . .
-RUN npm run copy
-
-FROM ghcr.io/getzola/zola:v0.23.6-alpine AS site
-WORKDIR /src
-COPY --from=assets /app /src
-RUN zola build --output-dir public
+RUN npx @11ty/eleventy
 
 FROM nginx:alpine
-COPY --from=site /src/public /usr/share/nginx/html
+COPY --from=assets /app/_site /usr/share/nginx/html
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
