@@ -49,4 +49,9 @@ export default async function(eleventyConfig) {
     eleventyConfig.addCollection("posts", (collectionApi) => {
         return collectionApi.getFilteredByGlob("src/posts/**/*.md");
     });
+
+    eleventyConfig.addCollection("postTags", (collectionApi) => {
+        const posts = collectionApi.getFilteredByGlob("src/posts/**/*.md");
+        return [...new Set(posts.flatMap((post) => post.data.tags ?? []))].sort();
+    });
 };
