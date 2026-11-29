@@ -3,6 +3,7 @@ import path from 'path';
 import postcss from 'postcss';
 import tailwindcss from '@tailwindcss/postcss';
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import fontAwesomePlugin from "@11ty/font-awesome";
 
 const tailwindImports = 'src/_includes/styles/tailwind.css';
 const outputDir = '_site';
@@ -41,5 +42,7 @@ export default async function(eleventyConfig) {
 			},
 			pictureAttributes: {}
 		},
-	});
+    });
+    
+    eleventyConfig.addPlugin(fontAwesomePlugin);
 };

@@ -5,7 +5,7 @@
     "license": "ISC",
     "type": "module",
     "devDependencies": {
-        "@fortawesome/fontawesome-free": "^7.3.1",
+        "@11ty/font-awesome": "^2.0.0",
         "@11ty/eleventy": "^3.1.8",
         "@tailwindcss/postcss": "^4.3.5",
         "postcss": "^8.5.34",
