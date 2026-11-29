@@ -28,10 +28,10 @@
 
             <!-- -->
 
-            <main class="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+            <main class="grid auto-rows-fr w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
                 {% for post in collections.posts %}
                     <a href="{{ post.url}}">
-                        <div class="flex flex-col gap-y-[1em] w-full bg-base-100 p-8 border border-neutral">
+                        <div class="flex h-full flex-col gap-y-[1em] w-full bg-base-100 p-8 border border-neutral">
                             <div class="flex justify-between">
                                 <h3 class="text-xs">{{ post.data.published }}</h3>
                                 <div>

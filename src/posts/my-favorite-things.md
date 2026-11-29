@@ -1,9 +1,13 @@
-+++
-title = "These are a few of my favorite things"
-date = 2026-08-29
-[taxonomies]
-tags = ["tools"]
-+++
+---
+layout: layouts/post.html
+title: These are a few of my favorite things
+published: Aug 8, 2026
+summary: A compilation of some of my favorite tools I have come across and actually use.
+image: /images/posts/my-favorite-things/sound-of-music.jpg
+alt: my favorite things
+tags:
+    - tools
+---
 
 # These are a few of my favorite things 🎶
 
@@ -13,7 +17,7 @@ I didn't know how to touch type until I graduated college! In between applying f
 
 Each exercise is catered to the letters on the keyboard you need to work on, based on accuracy and speed of previously completed exercises.
 
-![keybr](/images/my_favorite_things/keybr.png)
+![keybr](/images/posts/my-favorite-things/keybr.png)
 
 ## When you intermix too many English words in your Russian: [mezhdunami](https://mezhdunami.org/)
 
@@ -21,4 +25,4 @@ January 2026 I decided I was tired of my broken Russian, and responding to peopl
 
 The cyrillic alphabet is not too bad! I think I got it down in just a couple of hours over the course of a few days. I was reading simple sentences shortly after.
 
-![mezhdunami](/images/my_favorite_things/mezhdunami.png)
+![mezhdunami](/images/posts/my-favorite-things/mezhdunami.png)
