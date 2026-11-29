@@ -1,9 +1,15 @@
-+++
-title = "Why I love observability"
-date = 2024-08-10
-[taxonomies]
-tags = ["OpenTelemetry", "Application Insights", "Well architected framework", "Observability"]
-+++
+---
+layout: layouts/post.html
+title: Why I love observability
+date: 2024-08-10
+published: "Aug 10, 2024"
+summary: "Why observability underpins operational excellence and helps measure performance, cost, reliability, and security."
+tags:
+  - opentelemetry
+  - application insights
+  - well architected framework
+  - observability
+---
 
 ## Why I love observability
 

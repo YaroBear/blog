@@ -1,9 +1,15 @@
-+++
-title = "Biking to Utah lake"
-date = 2024-11-10
-[taxonomies]
-tags = ["biking", "utah"]
-+++
+---
+layout: layouts/post.html
+title: Biking to Utah Lake
+date: 2024-11-10
+published: "Nov 10, 2024"
+summary: "A 54-mile ride from Sandy to Utah Lake and back along the Jordan River Parkway Trail."
+image: /images/posts/biking-utah-lake/utah_lake.webp
+alt: "Utah Lake with my bike"
+tags:
+  - biking
+  - utah
+---
 
 It wasn't long ago I found out that the [Jordan River Parkway Trail](https://www.slc.gov/parks/parks-division/jordan-river-parkway-trail/) in Utah is the longest paved _urban_ trail in the United States (the bold "urban" was not a mistake; there are longer trails in the US that aren't urban 😂).
 
@@ -21,4 +27,4 @@ I did make it back home safely, covering just over 54 miles in 5 hours and 20 mi
 
 Unfortunately, the cold caused a pretty bad flare of dermatitis all over my ears and scalp... but I still think that the trip was worth it! How else would I have been able to get this awesome picture?
 
-![Utah Lake with my bike](/images/biking_utah_lake/utah_lake.webp)
+![Utah Lake with my bike](/images/posts/biking-utah-lake/utah_lake.webp)

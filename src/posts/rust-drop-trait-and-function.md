@@ -1,9 +1,14 @@
-+++
-title = "Rust's Drop trait and drop function"
-date = 2021-07-25
-[taxonomies]
-tags = ["rust", "traits", "drop"]
-+++
+---
+layout: layouts/post.html
+title: "Rust's Drop trait and drop function"
+date: 2021-07-25
+published: "Jul 25, 2021"
+summary: "A short explanation of Rust's Drop trait, std::mem::drop, and when values are destroyed."
+tags:
+  - rust
+  - traits
+  - drop
+---
 
 Rust has been on my mind for the last couple of weeks and I wanted to get back into it (after wanting to get into it over a year ago). This blog has also been on my mind lately (and also left on the back burner over a year ago)... So let's get to it. This is just a simple note for myself that I can refer to later and solidify the concept.
 

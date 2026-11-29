@@ -1,9 +1,14 @@
-+++
-title = "Welcome to my blog"
-date = 2020-07-07
-[taxonomies]
-tags = ["welcome", "test", "hello"]
-+++
+---
+layout: layouts/post.html
+title: Welcome to my blog
+date: 2020-07-07
+published: "Jul 7, 2020"
+summary: "A welcome to the blog and a preview of the topics I plan to write about."
+tags:
+  - welcome
+  - test
+  - hello
+---
 
 # Welcome
 

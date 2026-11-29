@@ -1,9 +1,17 @@
-+++
-title = "Cargo workspace dependency woes"
-date = 2021-12-31
-[taxonomies]
-tags = ["rust", "cargo", "troubleshooting", "cargo dependencies"]
-+++
+---
+layout: layouts/post.html
+title: Cargo workspace dependency woes
+date: 2021-12-31
+published: "Dec 31, 2021"
+summary: "How conflicting wasm-bindgen requirements from Bevy and Nannou caused a Cargo workspace dependency problem."
+image: /images/posts/cargo-workspace-woes/nannou_bevy_error.png
+alt: "Nannou and Bevy dependency error"
+tags:
+  - rust
+  - cargo
+  - troubleshooting
+  - cargo dependencies
+---
 
 They said learning rust would feel like a constant battle with the compiler. They were right. Most of the time it's because of user error with a nice little message telling you how to fix the error. Nice. Easy.
 When it's cargo yelling at you, it's because of some dependency conflict that is the fault of one of the many libraries in your dependency tree. Fun...
@@ -11,7 +19,7 @@ When it's cargo yelling at you, it's because of some dependency conflict that is
 In this case I was working on adding the second GUI to my [minesweeper-rs project](https://github.com/YaroBear/minesweeper-rs), this time with the implementation using the Bevy game engine. I structured my project using [cargo workspaces](https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html) so I wouldn't have to recompile the shared minesweeper-logic library for every GUI that I would build, and possibly other libraries that would be shared between Nannou, Bevy etc.
 
 This is the error I ran into right as I added the minesweeper-bevy binary project to the workspace:
-![nannou and bevy dependency error](/images/cargo_workspace_woes/nannou_bevy_error.png)
+![nannou and bevy dependency error](/images/posts/cargo-workspace-woes/nannou_bevy_error.png)
 
 Nannou depends on **wgpu 0.11.0**
 - Which has "loose" dependency on **wasm-bindgen ^0.2.76** (>= 0.2.76 and < 0.3.0)

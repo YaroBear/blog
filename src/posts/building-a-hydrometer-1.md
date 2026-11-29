@@ -1,13 +1,23 @@
-+++
-title = "Bridging the gap: Building an IOT Hydrometer"
-date = 2022-09-27
-[taxonomies]
-tags = ["esp8266", "i2c", "microcontroller", "hydrometer", "beer brewing", "bridging the gap"]
-+++
+---
+layout: layouts/post.html
+title: "Bridging the gap: Building an IoT Hydrometer"
+date: 2022-09-27
+published: "Sep 27, 2022"
+summary: "An introduction to building an IoT hydrometer and bridging the gap between following tutorials and building a complete project."
+image: /images/posts/building-a-hydrometer-1/project.webp
+alt: "ESP8266 with MPU6050"
+tags:
+  - esp8266
+  - i2c
+  - microcontroller
+  - hydrometer
+  - beer brewing
+  - bridging the gap
+---
 
-![esp8266 with mpu6050](/images/building_a_hydrometer/project.webp)
+![esp8266 with mpu6050](/images/posts/building-a-hydrometer-1/project.webp)
 
-![reading a hydrometer](/images/building_a_hydrometer/hydrometer.webp)
+![reading a hydrometer](/images/posts/building-a-hydrometer-1/hydrometer.webp)
 
 ## Bridging the gap between tutorial following and making fully featured projects
 

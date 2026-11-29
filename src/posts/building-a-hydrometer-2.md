@@ -1,9 +1,18 @@
-+++
-title = "What is a hydrometer and how do we build one?"
-date = 2022-10-02
-[taxonomies]
-tags = ["hydrometer", "bridging the gap", "hydrostatics", "accelerometer", "archimedes' principle"]
-+++
+---
+layout: layouts/post.html
+title: "What is a hydrometer and how do we build one?"
+date: 2022-10-02
+published: "Oct 2, 2022"
+summary: "An introduction to hydrometers, relative density, Archimedes' principle, and the physics behind an IoT hydrometer."
+image: /images/posts/building-a-hydrometer-2/twaddels_hydrometer.webp
+alt: "Twaddel hydrometer"
+tags:
+  - hydrometer
+  - bridging the gap
+  - hydrostatics
+  - accelerometer
+  - "archimedes' principle"
+---
 
 
 ## What is a hydrometer?
@@ -14,7 +23,7 @@ Because relative density is defined as the **ratio** of the densities of two dif
 
 A hydrometer can look like many things, but a very common one would look like this:
 
-![Twaddel Hydrometer](/images/building_a_hydrometer/twaddels_hydrometer.webp)
+![Twaddel Hydrometer](/images/posts/building-a-hydrometer-2/twaddels_hydrometer.webp)
 
 Isaac Hopkins (Q106121459), Public domain, via Wikimedia Commons
 

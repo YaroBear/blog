@@ -1,9 +1,16 @@
-+++
-title = "Setting up a simple team project workflow on github"
-date = 2020-07-19
-[taxonomies]
-tags = ["devops", "github", "github-actions"]
-+++
+---
+layout: layouts/post.html
+title: Setting up a simple team project workflow on GitHub
+date: 2020-07-19
+published: "Jul 19, 2020"
+summary: "A practical guide to branch protection, build and test checks, and automated deployment for team projects."
+image: /images/posts/setting-up-a-simple-team-project-workflow-on-github/add_rule.png
+alt: "Add a branch protection rule"
+tags:
+  - devops
+  - github
+  - github-actions
+---
 
 Before I started working as developer full-time there were many things that were not obvious to me.
 One of those things is how to structure a workflow for a project. Sure, simple projects where I was the only person touching the code may seem overkill for some of the things listed in this blog post. But I promise it will be worth your time upfront and save time for your future self. These guidelines will be even more important for **team projects**.
@@ -15,13 +22,13 @@ One of those things is how to structure a workflow for a project. Sure, simple p
 If you're working on a team project, can you commit changes and push directly to **master/main**? If the answer is yes, this is a huge problem and should be the first thing to fix.
 Generally, any changes to code should be made by branching off of the **master/main** or feature branch, and then creating a pull request to merge those changes back into the target branch. This ensures that someone other than yourself reviewed the code before changes were merged in. Humans make mistakes all the time. At the very least your fellow team members should be able to read the new code being checked in and understand what it does. Team members should take this opportunity to point out any mistakes or ways to improve the code before it is merged in.
 
-![add branch protection rule](/images/setting_up_a_simple_team_project_workflow_on_github/add_rule.png)
+![add branch protection rule](/images/posts/setting-up-a-simple-team-project-workflow-on-github/add_rule.png)
 
 Check "Require pull request reviews before merging"
 
 We will also be checking "Require status checks to pass before merging" in [2. Build Checks](#2-build-checks) below.
 
-![branch settings](/images/setting_up_a_simple_team_project_workflow_on_github/branch_settings_checked.png)
+![branch settings](/images/posts/setting-up-a-simple-team-project-workflow-on-github/branch_settings_checked.png)
 
 ### 2. Build checks
 
@@ -113,4 +120,4 @@ Some action require setting up a [personal access token](https://docs.github.com
 
 That about covers the most basic scenario. The sky is the limit from here, but setting up a basic workflow to build code and validate our pull requests will save a lot of time and headaches for your team. Also, it's pretty dang fun watching the logs as our build pipelines progress 🤓.
 
-![build and deploy workflow](/images/setting_up_a_simple_team_project_workflow_on_github/build_and_deploy.gif)
+![build and deploy workflow](/images/posts/setting-up-a-simple-team-project-workflow-on-github/build_and_deploy.gif)
