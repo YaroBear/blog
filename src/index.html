@@ -32,9 +32,12 @@ title: Yaroslav Berejnoi
                         {% endfor %}
                     </div>
                 </div>
-                <div class="aspect-square shrink-0 self-center">
-                    <img class="h-full w-full object-cover" alt="{{ post.data.alt }}" src="{{ post.data.image }}"/>
-                </div>
+                {% if post.data.image %}
+                    <div class="aspect-square w-full shrink-0 overflow-hidden">
+                        
+                        <img class="h-full w-full object-cover" sizes="(min-width: 64rem) calc(33.333vw - 4rem), (min-width: 40rem) calc(50vw - 4rem), calc(100vw - 4rem)" alt="{{ post.data.alt }}" src="{{ post.data.image }}"/>
+                    </div>
+                {% endif %}
                 <h4 class="text-sm font-bold">{{ post.data.title }}</h4>
                 <p class="text-xs">{{ post.data.summary }}</p>
             </div>
