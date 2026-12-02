@@ -33,7 +33,7 @@ export default async function(eleventyConfig) {
 		// output image formats
 		formats: ["webp", "gif"],
 		// output image widths
-		widths: ["auto"],
+		widths: [320, 640, 960],
 		// optional, attributes assigned on <img> nodes override these values
 		htmlOptions: {
 			imgAttributes: {
