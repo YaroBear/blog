@@ -11,7 +11,7 @@ tags:
   - intentional
 ---
 
-Months ago I joked to my wife and friends: "Why am I paying $13 a month for Spotify? I can buy a new CD every month instead and actually own my music!". I also started ideating on a business idea where you could pay some subscription fee, and get a used CD at your door step, and further extended that idea to all types of media. I'd call it *Physical media club*, with the slogan "You will own ~~nothing~~ *everything* and be happy. You could queue up CDs you want to obtain, or enable "surprise me" mode to have the service pick for you, and get a random CD that's similar to other albums and artists you've liked on services like Spotify.
+Months ago I joked to my wife and friends: "Why am I paying $13 a month for Spotify? I can buy a new CD every month instead and actually own my music!". I also started ideating on a business idea where you could pay some subscription fee, and get a used CD at your door step, and further extended that idea to all types of media. I'd call it *Physical media club*, with the slogan "You will own ~~nothing~~ *everything* and be happy". You could queue up CDs you want to obtain, or enable "surprise me" mode to have the service pick for you, and get a random CD that's similar to other albums and artists you've liked on services like Spotify.
 
 Here is a screenshot of the brain dump of notes dated June 14, 2026:
 
