@@ -1,6 +1,7 @@
 ---
 layout: layouts/post.html
 title: These are a few of my favorite things
+date: 2026-08-08
 published: Aug 8, 2026
 summary: A compilation of some of my favorite tools I have come across and actually use.
 image: /images/posts/my-favorite-things/sound-of-music.jpg
