@@ -10,6 +10,7 @@ const outputDir = '_site';
 
 export default async function(eleventyConfig) {
     eleventyConfig.setInputDirectory("src");
+    eleventyConfig.addPassthroughCopy("src/demos/**/*.js");
     
     const assets = {};
     eleventyConfig.on('eleventy.before', async () => {
