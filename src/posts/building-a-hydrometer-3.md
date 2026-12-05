@@ -3,7 +3,7 @@ layout: layouts/post.html
 title: "Hydrometer project update"
 date: 2026-12-05
 published: "Dec 5, 2026"
-summary: "An update to the electronic hydrometer I started building in September 2022"
+summary: "An update to the electronic hydrometer project I started in September 2022"
 image: /images/posts/building-a-hydrometer-3/11.png
 alt: ""
 tags:
