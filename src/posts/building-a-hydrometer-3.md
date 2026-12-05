@@ -71,3 +71,14 @@ I decided to go with the Seeed Studio XIAO ESP32C3 as the base micro-controller,
 At this point, the first prototype was probably 80% done, and programming was all that was left. Rather than mathematically figuring out where the center of buoyancy was and creating a theoretical formula, I planned to calibrate the device by placing it in water and gradually adding in salt to measure the relationship between tilt and density of the fluid, and extrapolate that into a formula.
 
 Will I ever finish this project? Maybe. It's tempting because the first prototype is so close to completion. However, the ease of calibration and sensitivity of the device is a big unknown at this point, and would probably result in at least 1 or 2 more prototypes to get things right. That would require a little more motivation than I have at this moment.
+
+Bonus:
+
+I created a demo to illustrate Archimedes' Principle in September 2023, but never got around to publishing that either. So here it is!
+
+<iframe
+  src="/demos/archimedes-principle/"
+  title="Interactive Archimedes' principle demo"
+  loading="lazy"
+  style="width: 100%; height: 650px; border: 0;"
+></iframe>
